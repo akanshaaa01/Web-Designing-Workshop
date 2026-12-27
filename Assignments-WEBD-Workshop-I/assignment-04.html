@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic and Non-Semantic Elements</title>
+    <link rel="stylesheet" href="assignment-04.css">
+</head>
+<body>
+    <section class="example">
+        <h2>Semantic Layout</h2>
+        <header>
+            <h1>College Portal</h1>
+        </header>
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#courses">Courses</a>
+        </nav>
+        <main id="home">
+            <h2>Admission Open</h2>
+            <p>Apply before 30 June.</p>
+        </main>
+        <aside>Notice: Library closed Sunday.</aside>
+        <footer>&copy; 2026 College</footer>
+    </section>
+
+    <section class="example">
+        <h2>Non-Semantic Layout (using div)</h2>
+        <div class="header">
+            <h1>College Portal</h1>
+        </div>
+        <div class="nav">
+            <a href="#home">Home</a> |
+            <a href="#courses">Courses</a>
+        </div>
+        <div class="content">
+            <h2>Admission Open</h2>
+            <p>Apply before 30 June.</p>
+        </div>
+        <div>Notice: Library closed Sunday.</div>
+        <div class="footer">&copy; 2026 College</div>
+    </section>
+</body>
+</html>

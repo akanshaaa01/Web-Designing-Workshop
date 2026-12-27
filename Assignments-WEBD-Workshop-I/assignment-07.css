@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.menu {
+    list-style-type: none;
+    background-color: #333;
+    padding: 0;
+    margin: 20px;
+    display: flex;
+}
+
+.menu li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 18px;
+}
+
+.menu li a:hover {
+    background-color: #555;
+}

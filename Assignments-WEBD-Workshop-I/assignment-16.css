@@ -1,0 +1,17 @@
+form {
+    margin: 20px;
+}
+
+p {
+    margin-bottom: 18px;
+}
+
+textarea {
+    margin-top: 5px;
+    max-width: 100%;
+}
+
+button {
+    margin-right: 5px;
+    padding: 5px 8px;
+}

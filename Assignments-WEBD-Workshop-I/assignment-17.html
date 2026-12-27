@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="assignment-17.css">
+</head>
+<body>
+    <form action="submit.php" method="post">
+        <p>
+            <label for="fullname">Full name</label><br>
+            <input type="text" id="fullname" name="fullname"
+                   placeholder="Full name" required>
+        </p>
+
+        <p>
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="you@college.edu" required>
+        </p>
+
+        <p>
+            <label for="mobile">Mobile</label><br>
+            <input type="tel" id="mobile" name="mobile"
+                   placeholder="10-digit mobile"
+                   pattern="[0-9]{10}"
+                   title="Enter exactly 10 digits"
+                   required>
+        </p>
+
+        <p>
+            <label for="password">Password</label><br>
+            <input type="password" id="password" name="password"
+                   placeholder="Min 6 characters"
+                   minlength="6" required>
+        </p>
+
+        <p>
+            <label for="age">Age</label><br>
+            <input type="number" id="age" name="age"
+                   min="17" max="30" placeholder="Age (17-30)" required>
+        </p>
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>

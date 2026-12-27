@@ -1,0 +1,18 @@
+.example {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+header, .header {
+    background: #eeeeee;
+    padding: 8px;
+}
+
+nav, .nav {
+    margin: 10px 0;
+}
+
+footer, .footer {
+    margin-top: 12px;
+}

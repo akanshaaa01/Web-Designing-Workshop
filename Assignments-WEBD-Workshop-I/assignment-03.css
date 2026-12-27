@@ -1,0 +1,13 @@
+.block {
+    display: block;
+    background-color: lightblue;
+    margin: 5px 0;
+    padding: 3px;
+}
+
+.inline {
+    display: inline;
+    background-color: lightgreen;
+    margin-right: 3px;
+    padding: 3px;
+}
