@@ -2,12 +2,10 @@ table {
     border-collapse: collapse;
     margin: 20px;
 }
-
 caption {
     font-weight: bold;
     padding: 8px;
 }
-
 th, td {
     border: 1px solid black;
     padding: 10px;
