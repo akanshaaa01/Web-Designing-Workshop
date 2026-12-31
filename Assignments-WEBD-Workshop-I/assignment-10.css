@@ -2,7 +2,6 @@ img, video, audio, iframe {
     display: block;
     margin-bottom: 15px;
 }
-
 iframe {
     max-width: 100%;
 }
